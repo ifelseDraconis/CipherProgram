@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CipherMake/1.0.0": {
+        "dependencies": {
+          "CipherDarkedge": "1.0.0"
+        },
+        "runtime": {
+          "CipherMake.dll": {}
+        }
+      },
+      "CipherDarkedge/1.0.0": {
+        "runtime": {
+          "CipherDarkedge.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CipherMake/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CipherDarkedge/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

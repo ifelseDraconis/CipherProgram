@@ -1,0 +1,11 @@
+F:\Classwork\CipherDarkedge\bin\Debug\net8.0\CipherDarkedge.deps.json
+F:\Classwork\CipherDarkedge\bin\Debug\net8.0\CipherDarkedge.dll
+F:\Classwork\CipherDarkedge\bin\Debug\net8.0\CipherDarkedge.pdb
+F:\Classwork\CipherDarkedge\obj\Debug\net8.0\CipherDarkedge.GeneratedMSBuildEditorConfig.editorconfig
+F:\Classwork\CipherDarkedge\obj\Debug\net8.0\CipherDarkedge.AssemblyInfoInputs.cache
+F:\Classwork\CipherDarkedge\obj\Debug\net8.0\CipherDarkedge.AssemblyInfo.cs
+F:\Classwork\CipherDarkedge\obj\Debug\net8.0\CipherDarkedge.csproj.CoreCompileInputs.cache
+F:\Classwork\CipherDarkedge\obj\Debug\net8.0\CipherDarkedge.dll
+F:\Classwork\CipherDarkedge\obj\Debug\net8.0\refint\CipherDarkedge.dll
+F:\Classwork\CipherDarkedge\obj\Debug\net8.0\CipherDarkedge.pdb
+F:\Classwork\CipherDarkedge\obj\Debug\net8.0\ref\CipherDarkedge.dll

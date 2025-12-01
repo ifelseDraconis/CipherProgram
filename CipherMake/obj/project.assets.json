@@ -1,0 +1,105 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0-windows7.0": {
+      "CipherDarkedge/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/CipherDarkedge.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CipherDarkedge.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CipherDarkedge/1.0.0": {
+      "type": "project",
+      "path": "../CipherDarkedge/CipherDarkedge.csproj",
+      "msbuildProject": "../CipherDarkedge/CipherDarkedge.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows7.0": [
+      "CipherDarkedge >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\ErgoD\\.nuget\\packages\\": {},
+    "E:\\boxInterior\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "F:\\Classwork\\CipherMake\\CipherMake.csproj",
+      "projectName": "CipherMake",
+      "projectPath": "F:\\Classwork\\CipherMake\\CipherMake.csproj",
+      "packagesPath": "C:\\Users\\ErgoD\\.nuget\\packages\\",
+      "outputPath": "F:\\Classwork\\CipherMake\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "E:\\boxInterior\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\ErgoD\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {
+            "F:\\Classwork\\CipherDarkedge\\CipherDarkedge.csproj": {
+              "projectPath": "F:\\Classwork\\CipherDarkedge\\CipherDarkedge.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0-windows7.0": {
+        "targetAlias": "net8.0-windows",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WindowsForms": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
